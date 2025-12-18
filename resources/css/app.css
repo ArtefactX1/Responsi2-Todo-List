@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+    .neo-card {
+        @apply bg-white border-4 border-black;
+    }
+    
+    .neo-input {
+        @apply w-full border-2 border-black p-3 font-bold focus:outline-none focus:bg-neo-main focus:shadow-neo transition-all rounded-none;
+    }
+
+    .neo-btn {
+        @apply inline-block bg-black text-white font-black py-3 px-5 border-2 border-black hover:bg-neo-main hover:text-black hover:shadow-neo active:translate-x-[4px] active:translate-y-[4px] active:shadow-none transition-all;
+    }
+    
+    .neo-btn-main {
+        @apply bg-neo-main text-black;
+    }
+}
